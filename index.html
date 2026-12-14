@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carol Montenegro| Portfólio & Projetos</title>
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --card-bg: #161b22;
+            --text-main: #c9d1d9;
+            --text-muted: #8b949e;
+            --accent: #58a6ff;
+            --border: #30363d;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            padding: 3rem 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid var(--accent);
+            margin-bottom: 1rem;
+            object-fit: cover;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            color: #ffffff;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .social-links a {
+            color: var(--accent);
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: 500;
+            transition: opacity 0.2s;
+        }
+
+        .social-links a:hover {
+            opacity: 0.8;
+            text-decoration: underline;
+        }
+
+        section {
+            margin: 3rem 0;
+        }
+
+        h2 {
+            color: #ffffff;
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-left: 4px solid var(--accent);
+            padding-left: 10px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1.5rem;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-3px);
+            border-color: var(--accent);
+        }
+
+        .card h3 {
+            color: #ffffff;
+            margin-bottom: 0.5rem;
+        }
+
+        .card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+        }
+
+        .card a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+
+        .tag {
+            background-color: rgba(88, 166, 255, 0.15);
+            color: var(--accent);
+            padding: 0.2rem 0.6rem;
+            border-radius: 12px;
+            font-size: 0.8rem;
+        }
+
+        footer {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--border);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <!-- Substitua pelo link da sua foto do GitHub (ex: https://github.com) -->
+            <img src="img/perfil.jpg" alt="Foto de Perfil" class="avatar">
+            <h1>Carolina A Montenegro Rocha</h1>
+            <p class="subtitle">Pesquisador | Desenvolvedor | Criador de Conteúdo</p>
+            <div class="social-links">
+                <a href="https://github.com" target="_blank">GitHub</a>
+                <a href="https://www.linkedin.com/in/carol-a-m-rocha-26058031b/" target="_blank">LinkedIn</a>
+                <a href="mailto:tekme3.14@gmail.com">E-mail</a>
+            </div>
+        </header>
+
+        <section id="sobre">
+            <h2>Sobre Mim</h2>
+            <p>
+                Olá! Bem-vindo à minha página pessoal. Aqui compartilho meus estudos, artigos e projetos desenvolvidos nas áreas de tecnologia, ciência da computação e inovação. Sinta-se à vontade para explorar meus repositórios e entrar em contato.
+            </p>
+            <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">Computação Quântica</span>
+                <span class="tag">Segurança da Informação</span>
+                <span class="tag">Pesquisa Acadêmica</span>
+            </div>
+        </section>
+
+        <section id="projetos">
+            <h2>Projetos & Publicações</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Projeto 1: Algoritmos Quânticos</h3>
+                    <p>Implementação prática dos algoritmos de Grover e Shor utilizando Qiskit para simulações.</p>
+                    <a href="https://github.com" target="_blank">Ver no GitHub →</a>
+                </div>
+                <div class="card">
+                    <h3>Projeto 2: Meus Artigos & Blogs</h3>
+                    <p>Central de links para meus blogs técnicos e publicações sobre tecnologia e carreira.</p>
+                    <a href="https://github.com" target="_blank">Acessar →</a>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 Seu Nome. Hospedado no GitHub Pages.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
