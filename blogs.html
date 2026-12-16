@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiversos | Hub de Projetos - Carol Montenegro</title>
+    <style>
+        /* Reset e Configurações Gerais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background: radial-gradient(circle at top center, #161b33 0%, #090a0f 100%);
+            color: #e2e8f0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            padding: 2rem 1.5rem;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho */
+        header {
+            text-align: center;
+            max-width: 750px;
+            margin-top: 2rem;
+            margin-bottom: 3.5rem;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            font-weight: 300;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            background: linear-gradient(90deg, #a78bfa, #38bdf8, #f472b6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.8rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #94a3b8;
+            font-weight: 300;
+        }
+
+        /* Grid dos Blogs (Cards) */
+        .hub-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            width: 100%;
+            max-width: 1100px;
+            margin-bottom: 4rem;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 2.2rem 1.8rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(167, 139, 250, 0.4);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5), 0 0 20px rgba(167, 139, 250, 0.15);
+        }
+
+        .card-tag {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #38bdf8;
+            margin-bottom: 0.8rem;
+            font-weight: 600;
+        }
+
+        .card h2 {
+            font-size: 1.6rem;
+            color: #ffffff;
+            margin-bottom: 0.5rem;
+        }
+
+        .card-subtitle {
+            font-size: 0.9rem;
+            color: #a78bfa;
+            font-style: italic;
+            margin-bottom: 1.2rem;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            color: #cbd5e1;
+            margin-bottom: 2rem;
+        }
+
+        /* Botões */
+        .btn {
+            display: inline-block;
+            text-align: center;
+            text-decoration: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 500;
+            font-size: 0.95rem;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+            background: rgba(255, 255, 255, 0.07);
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .card:hover .btn {
+            background: linear-gradient(90deg, #7c3aed, #2563eb);
+            border-color: transparent;
+            box-shadow: 0 4px 15px rgba(124, 58, 237, 0.4);
+        }
+
+        /* Cores de destaque específicas por card */
+        .card.teoria .card-tag { color: #c084fc; }
+        .card.tech .card-tag { color: #38bdf8; }
+        .card.urania .card-tag { color: #f472b6; }
+
+        /* Rodapé */
+        footer {
+            text-align: center;
+            font-size: 0.85rem;
+            color: #64748b;
+            padding-top: 1rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            width: 100%;
+            max-width: 1100px;
+        }
+
+        /* Responsividade */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            .hub-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Multiversos</h1>
+        <p>Conexões entre espaço-tempo, ciência, tecnologia e a jornada das ideias por Carol Montenegro.</p>
+    </header>
+
+    <main class="hub-container">
+        
+        <!-- Card 1: Teoria de Tudo -->
+        <article class="card teoria">
+            <div>
+                <div class="card-tag">Ciência &bull; Psique &bull; Tempo e Espaço</div>
+                <h2>Teoria de Tudo</h2>
+                <div class="card-subtitle">Entre o mundo da lua e das ideias</div>
+                <p>Reflexões sobre espaço-tempo, física, psicologia junguiana, alquimia, dualidade e a conexão entre o microcosmo interior e o universo.</p>
+            </div>
+            <a href="https://teoriadetudo.wordpress.com" target="_blank" rel="noopener noreferrer" class="btn">Explorar Teoria de Tudo</a>
+        </article>
+
+        <!-- Card 2: Tech.Me -->
+        <article class="card tech">
+            <div>
+                <div class="card-tag">Tecnologia &bull; Inovação &bull; Futuro</div>
+                <h2>Tech.Me</h2>
+                <div class="card-subtitle">Sistemas, dados e novas fronteiras</div>
+                <p>Um espaço dedicado à tecnologia, inteligência artificial, computação e às ferramentas que moldam a cognição e o mundo digital.</p>
+            </div>
+            <!-- Nota: Verifique se o link correto é techme17.wordpress.com -->
+            <a href="https://techme17.wordpress.com" target="_blank" rel="noopener noreferrer" class="btn">Acessar Tech.Me</a>
+        </article>
+
+        <!-- Card 3: Orbitrário / Urania -->
+        <article class="card urania">
+            <div>
+                <div class="card-tag">Cosmogonia &bull; Geometria &bull; Orbit</div>
+                <h2>Orbitrário</h2>
+                <div class="card-subtitle">Urania e ETc…</div>
+                <p>Insights capturados na órbita de Urano sobre dimensões paralelas, probabilidade de eventos, geometria espacial e fluxo de energia.</p>
+            </div>
+            <a href="https://uraniaxx.wordpress.com" target="_blank" rel="noopener noreferrer" class="btn">Entrar em Órbita</a>
+        </article>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Carol Montenegro &mdash; Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
