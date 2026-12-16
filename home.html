@@ -20,6 +20,86 @@
             box-sizing: border-box;
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
         }
+         
+    .secao-certificados {
+      max-width: 1100px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .secao-certificados h2 {
+      margin-bottom: 30px;
+      font-size: 2rem;
+      color: #222;
+    }
+
+    /* Grade alinhada em 3 colunas (2 linhas de 3 itens = 6 certificados) */
+    .grade-certificados {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .card-certificado {
+      background: #fff;
+      border-radius: 8px;
+      padding: 16px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease;
+    }
+
+    .card-certificado:hover {
+      transform: translateY(-5px);
+    }
+
+    .card-certificado img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 4px;
+      border: 1px solid #ddd;
+    }
+
+    .card-certificado h3 {
+      font-size: 1.1rem;
+      margin: 15px 0 5px;
+    }
+
+    .card-certificado p {
+      font-size: 0.9rem;
+      color: #666;
+      margin: 0 0 15px;
+    }
+
+    .btn-ver {
+      display: inline-block;
+      padding: 8px 16px;
+      background-color: #0056b3;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 4px;
+      font-size: 0.9rem;
+    }
+
+    .btn-ver:hover {
+      background-color: #003d82;
+    }
+
+    /* Responsividade para tablets e celulares */
+    @media (max-width: 900px) {
+      .grade-certificados {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .grade-certificados {
+        grid-template-columns: 1fr;
+      }
+    }
 
         body {
             background-color: var(--bg-color);
@@ -167,23 +247,51 @@
       
     </div>
   
-<div class="container">
-        
+<section class="secao-certificados">
+    <h2>Certificados e Formações</h2>
 
-    <img src="imagens/CONTECSI2022.jpeg" alt="Ilustração">
-    <img src="imagens/CongressoSaude.jpeg" alt="Ilustração">
-    <img src="imagens/ciberseguranca_cc.jpg" alt="Ilustração">
-    <img src="imagens/UniversoEstacio.jpeg" alt="Ilustração"
+    <div class="grade-certificados">
+      
+      <!-- Certificado 1 -->
+      <div class="card-certificado">
+        <img src="certificado1.jpg" alt="Certificado 1">
+               <a href="certificado1.pdf" target="_blank" class="btn-ver">Ver Certificado</a>
+      </div>
 
-    <div class="container">
-        
-        <footer>
-            <p>© 2026 Carol Montenegro. Hospedado no GitHub Pages.</p>
-        </footer>
-    </div>    
+      <!-- Certificado 2 -->
+      <div class="card-certificado">
+        <img src="certificado2.jpg" alt="Certificado 2">
+      
+        <a href="certificado2.pdf" target="_blank" class="btn-ver">Ver Certificado</a>
+      </div>
 
+      <!-- Certificado 3 -->
+      <div class="card-certificado">
+        <img src="certificado3.jpg" alt="Certificado 3">
+              <a href="certificado3.pdf" target="_blank" class="btn-ver">Ver Certificado</a>
+      </div>
 
-    
-</div>    
+      <!-- Certificado 4 -->
+      <div class="card-certificado">
+        <img src="certificado4.jpg" alt="Certificado 4">
+      
+        <a href="certificado4.pdf" target="_blank" class="btn-ver">Ver Certificado</a>
+      </div>
+
+      <!-- Certificado 5 -->
+      <div class="card-certificado">
+        <img src="certificado5.jpg" alt="Certificado 5">
+              <a href="certificado5.pdf" target="_blank" class="btn-ver">Ver Certificado</a>
+      </div>
+
+      <!-- Certificado 6 -->
+      <div class="card-certificado">
+        <img src="certificado6.jpg" alt="Certificado 6">
+       
+        <a href="certificado6.pdf" target="_blank" class="btn-ver">Ver Certificado</a>
+      </div>
+
+    </div>
+  </section>
 </body>
 </html>
